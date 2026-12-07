@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="100%" height="100%" fill="#0f172a" rx="12"/>
+<text x="28" y="36" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Agent Benchmark Comparison (36-Task Multi-Hop Suite)</text>
+<rect x="440" y="23" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="457" y="33" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Strict Success</text>
+<rect x="545" y="23" width="12" height="12" rx="2" fill="#0d9488"/>
+<text x="562" y="33" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Tool Acc</text>
+<rect x="625" y="23" width="12" height="12" rx="2" fill="#7c3aed"/>
+<text x="642" y="33" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Seq Match</text>
+<line x1="190" y1="55" x2="190" y2="310" stroke="#1e293b" stroke-width="1"/>
+<text x="190" y="328" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">0%</text>
+<line x1="310" y1="55" x2="310" y2="310" stroke="#1e293b" stroke-width="1"/>
+<text x="310" y="328" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">25%</text>
+<line x1="430" y1="55" x2="430" y2="310" stroke="#1e293b" stroke-width="1"/>
+<text x="430" y="328" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">50%</text>
+<line x1="550" y1="55" x2="550" y2="310" stroke="#1e293b" stroke-width="1"/>
+<text x="550" y="328" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">75%</text>
+<line x1="670" y1="55" x2="670" y2="310" stroke="#1e293b" stroke-width="1"/>
+<text x="670" y="328" fill="#64748b" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">100%</text>
+<text x="28" y="87" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Unguided Baseline</text>
+<text x="28" y="103" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">No self-correction / ungrounded</text>
+<rect x="190" y="65" width="453" height="15" rx="3" fill="#2563eb"/>
+<text x="651" y="77" fill="#e2e8f0" font-family="monospace" font-size="11">94.4%</text>
+<rect x="190" y="85" width="453" height="15" rx="3" fill="#0d9488"/>
+<text x="651" y="97" fill="#e2e8f0" font-family="monospace" font-size="11">94.4%</text>
+<rect x="190" y="105" width="440" height="15" rx="3" fill="#7c3aed"/>
+<text x="638" y="117" fill="#e2e8f0" font-family="monospace" font-size="11">91.7%</text>
+<text x="28" y="151" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Strict JSON Agent</text>
+<text x="28" y="167" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">prompt=strict_json</text>
+<rect x="190" y="129" width="480" height="15" rx="3" fill="#2563eb"/>
+<text x="678" y="141" fill="#e2e8f0" font-family="monospace" font-size="11">100.0%</text>
+<rect x="190" y="149" width="480" height="15" rx="3" fill="#0d9488"/>
+<text x="678" y="161" fill="#e2e8f0" font-family="monospace" font-size="11">100.0%</text>
+<rect x="190" y="169" width="480" height="15" rx="3" fill="#7c3aed"/>
+<text x="678" y="181" fill="#e2e8f0" font-family="monospace" font-size="11">100.0%</text>
+<text x="28" y="215" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">ReAct + Self-Heal</text>
+<text x="28" y="231" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">prompt=react_cot</text>
+<rect x="190" y="193" width="480" height="15" rx="3" fill="#2563eb"/>
+<text x="678" y="205" fill="#e2e8f0" font-family="monospace" font-size="11">100.0%</text>
+<rect x="190" y="213" width="480" height="15" rx="3" fill="#0d9488"/>
+<text x="678" y="225" fill="#e2e8f0" font-family="monospace" font-size="11">100.0%</text>
+<rect x="190" y="233" width="480" height="15" rx="3" fill="#7c3aed"/>
+<text x="678" y="245" fill="#e2e8f0" font-family="monospace" font-size="11">100.0%</text>
+</svg>

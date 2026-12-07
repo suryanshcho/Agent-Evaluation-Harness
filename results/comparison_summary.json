@@ -1,0 +1,23 @@
+[
+  {
+    "label": "Unguided Baseline",
+    "sublabel": "No self-correction / ungrounded",
+    "strict_success": 0.9444,
+    "tool_accuracy": 0.9444,
+    "seq_accuracy": 0.9167
+  },
+  {
+    "label": "Strict JSON Agent",
+    "sublabel": "prompt=strict_json",
+    "strict_success": 1.0,
+    "tool_accuracy": 1.0,
+    "seq_accuracy": 1.0
+  },
+  {
+    "label": "ReAct + Self-Heal",
+    "sublabel": "prompt=react_cot",
+    "strict_success": 1.0,
+    "tool_accuracy": 1.0,
+    "seq_accuracy": 1.0
+  }
+]

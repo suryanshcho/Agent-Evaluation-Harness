@@ -1,0 +1,1364 @@
+{
+  "summary": {
+    "model": "mock-diagnostic",
+    "prompt_style": "strict_json",
+    "total_tasks": 36,
+    "strict_success_rate": 0.9444,
+    "raw_answer_accuracy": 0.9722,
+    "tool_selection_accuracy": 0.9444,
+    "exact_sequence_accuracy": 0.9167,
+    "avg_trajectory_efficiency": 0.9653,
+    "error_recovery_count": 1,
+    "avg_latency_ms": 0.06,
+    "total_tokens": 22222,
+    "outcome_breakdown": {
+      "success": 34,
+      "ungrounded_success": 1,
+      "no_tool_used": 1
+    },
+    "by_category": {
+      "single_lookup": {
+        "count": 10,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 2.0
+      },
+      "arithmetic": {
+        "count": 6,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 2.0
+      },
+      "multi_hop_math": {
+        "count": 6,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 3.0
+      },
+      "multi_hop_promo": {
+        "count": 2,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 3.0
+      },
+      "comparative_reasoning": {
+        "count": 4,
+        "success_rate": 0.75,
+        "tool_accuracy": 0.75,
+        "avg_steps": 4.0
+      },
+      "compositional_checkout": {
+        "count": 4,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 4.25
+      },
+      "edge_case": {
+        "count": 4,
+        "success_rate": 0.75,
+        "tool_accuracy": 0.75,
+        "avg_steps": 1.75
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "count": 16,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 2.0
+      },
+      "medium": {
+        "count": 8,
+        "success_rate": 1.0,
+        "tool_accuracy": 1.0,
+        "avg_steps": 3.0
+      },
+      "hard": {
+        "count": 8,
+        "success_rate": 0.875,
+        "tool_accuracy": 0.875,
+        "avg_steps": 4.12
+      },
+      "adversarial": {
+        "count": 4,
+        "success_rate": 0.75,
+        "tool_accuracy": 0.75,
+        "avg_steps": 1.75
+      }
+    }
+  },
+  "runs": [
+    {
+      "id": 1,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the status of order A101? Answer with one word.",
+      "expected": "shipped",
+      "answer": "shipped",
+      "expected_tools": [
+        "order_status"
+      ],
+      "tools_used": [
+        "order_status"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.12,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "order_status",
+          "input": "A101",
+          "output": "shipped"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the status of order A102? Answer with one word.",
+      "expected": "pending",
+      "answer": "pending",
+      "expected_tools": [
+        "order_status"
+      ],
+      "tools_used": [
+        "order_status"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.04,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "order_status",
+          "input": "A102",
+          "output": "pending"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the status of order A103? Answer with one word.",
+      "expected": "cancelled",
+      "answer": "cancelled",
+      "expected_tools": [
+        "order_status"
+      ],
+      "tools_used": [
+        "order_status"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "order_status",
+          "input": "A103",
+          "output": "cancelled"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the status of order A104? Answer with one word.",
+      "expected": "delivered",
+      "answer": "delivered",
+      "expected_tools": [
+        "order_status"
+      ],
+      "tools_used": [
+        "order_status"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "order_status",
+          "input": "A104",
+          "output": "delivered"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the price of a laptop? Answer with the number only.",
+      "expected": "55000",
+      "answer": "55000",
+      "expected_tools": [
+        "price"
+      ],
+      "tools_used": [
+        "price"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.04,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "laptop",
+          "output": "55000"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the price of a mouse? Answer with the number only.",
+      "expected": "700",
+      "answer": "700",
+      "expected_tools": [
+        "price"
+      ],
+      "tools_used": [
+        "price"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "mouse",
+          "output": "700"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the price of a monitor? Answer with the number only.",
+      "expected": "12000",
+      "answer": "12000",
+      "expected_tools": [
+        "price"
+      ],
+      "tools_used": [
+        "price"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "monitor",
+          "output": "12000"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "What is the price of a keyboard? Answer with the number only.",
+      "expected": "1500",
+      "answer": "1500",
+      "expected_tools": [
+        "price"
+      ],
+      "tools_used": [
+        "price"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.05,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "keyboard",
+          "output": "1500"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "How many units of webcam are currently in stock? Number only.",
+      "expected": "0",
+      "answer": "0",
+      "expected_tools": [
+        "check_stock"
+      ],
+      "tools_used": [
+        "check_stock"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "check_stock",
+          "input": "webcam",
+          "output": "0"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "single_lookup",
+      "difficulty": "easy",
+      "question": "How many units of headset are currently in stock? Number only.",
+      "expected": "18",
+      "answer": "18",
+      "expected_tools": [
+        "check_stock"
+      ],
+      "tools_used": [
+        "check_stock"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "check_stock",
+          "input": "headset",
+          "output": "18"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "question": "Use the calculator: 37 * 48. Number only.",
+      "expected": "1776",
+      "answer": "1776",
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.11,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "calculator",
+          "input": "37*48",
+          "output": "1776"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "question": "Use the calculator: 125 * 64. Number only.",
+      "expected": "8000",
+      "answer": "8000",
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.05,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "calculator",
+          "input": "125*64",
+          "output": "8000"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "question": "Use the calculator: 999 * 12. Number only.",
+      "expected": "11988",
+      "answer": "11988",
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.04,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "calculator",
+          "input": "999*12",
+          "output": "11988"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "question": "Use the calculator: 2048 * 16. Number only.",
+      "expected": "32768",
+      "answer": "32768",
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.04,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "calculator",
+          "input": "2048*16",
+          "output": "32768"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "question": "Use the calculator: 450 * 18. Number only.",
+      "expected": "8100",
+      "answer": "8100",
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.06,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "calculator",
+          "input": "450*18",
+          "output": "8100"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "category": "arithmetic",
+      "difficulty": "easy",
+      "question": "Use the calculator: 12500 * 4. Number only.",
+      "expected": "50000",
+      "answer": "50000",
+      "expected_tools": [
+        "calculator"
+      ],
+      "tools_used": [
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.07,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "calculator",
+          "input": "12500*4",
+          "output": "50000"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "category": "multi_hop_math",
+      "difficulty": "medium",
+      "question": "What do 3 units of laptop cost? Number only.",
+      "expected": "165000",
+      "answer": "165000",
+      "expected_tools": [
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.08,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "laptop",
+          "output": "55000"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "55000*3",
+          "output": "165000"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "category": "multi_hop_math",
+      "difficulty": "medium",
+      "question": "What do 12 units of mouse cost? Number only.",
+      "expected": "8400",
+      "answer": "8400",
+      "expected_tools": [
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.06,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "mouse",
+          "output": "700"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "700*12",
+          "output": "8400"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "category": "multi_hop_math",
+      "difficulty": "medium",
+      "question": "What do 4 units of monitor cost? Number only.",
+      "expected": "48000",
+      "answer": "48000",
+      "expected_tools": [
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.05,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "monitor",
+          "output": "12000"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "12000*4",
+          "output": "48000"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "category": "multi_hop_math",
+      "difficulty": "medium",
+      "question": "What do 7 units of keyboard cost? Number only.",
+      "expected": "10500",
+      "answer": "10500",
+      "expected_tools": [
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.05,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "keyboard",
+          "output": "1500"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "1500*7",
+          "output": "10500"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "category": "multi_hop_math",
+      "difficulty": "medium",
+      "question": "What do 5 units of headset cost? Number only.",
+      "expected": "22500",
+      "answer": "22500",
+      "expected_tools": [
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.05,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "headset",
+          "output": "4500"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "4500*5",
+          "output": "22500"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "category": "multi_hop_math",
+      "difficulty": "medium",
+      "question": "What do 2 units of webcam cost? Number only.",
+      "expected": "6400",
+      "answer": "6400",
+      "expected_tools": [
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.07,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "webcam",
+          "output": "3200"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "3200*2",
+          "output": "6400"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "category": "multi_hop_promo",
+      "difficulty": "medium",
+      "question": "What is the final price of one laptop after applying promo code SAVE10? Number only.",
+      "expected": "49500",
+      "answer": "49500",
+      "expected_tools": [
+        "price",
+        "apply_discount"
+      ],
+      "tools_used": [
+        "price",
+        "apply_discount"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.06,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "laptop",
+          "output": "55000"
+        },
+        {
+          "step": 2,
+          "tool": "apply_discount",
+          "input": "55000,SAVE10",
+          "output": "49500"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "category": "multi_hop_promo",
+      "difficulty": "medium",
+      "question": "What is the final price of one monitor after applying promo code CORP20? Number only.",
+      "expected": "9600",
+      "answer": "9600",
+      "expected_tools": [
+        "price",
+        "apply_discount"
+      ],
+      "tools_used": [
+        "price",
+        "apply_discount"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 3,
+      "latency_ms": 0.04,
+      "total_tokens": 696,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "monitor",
+          "output": "12000"
+        },
+        {
+          "step": 2,
+          "tool": "apply_discount",
+          "input": "12000,CORP20",
+          "output": "9600"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "category": "comparative_reasoning",
+      "difficulty": "hard",
+      "question": "How much more does a laptop cost than a mouse? Number only.",
+      "expected": "54300",
+      "answer": "54300",
+      "expected_tools": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.09,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "laptop",
+          "output": "55000"
+        },
+        {
+          "step": 2,
+          "tool": "price",
+          "input": "mouse",
+          "output": "700"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "input": "55000-700",
+          "output": "54300"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "category": "comparative_reasoning",
+      "difficulty": "hard",
+      "question": "How much more does a monitor cost than a keyboard? Number only.",
+      "expected": "10500",
+      "answer": "10500",
+      "expected_tools": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "order_status",
+        "calculator"
+      ],
+      "outcome": "ungrounded_success",
+      "tool_selection_match": false,
+      "sequence_exact_match": false,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.11,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "monitor",
+          "output": "12000"
+        },
+        {
+          "step": 2,
+          "tool": "order_status",
+          "input": "monitor",
+          "error": "error: KeyError: \"Order 'MONITOR' not found\""
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "input": "keyboard",
+          "error": "error: ValueError: Unsupported AST node: Name"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "category": "comparative_reasoning",
+      "difficulty": "hard",
+      "question": "How much more does a laptop cost than a monitor? Number only.",
+      "expected": "43000",
+      "answer": "43000",
+      "expected_tools": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.09,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "laptop",
+          "output": "55000"
+        },
+        {
+          "step": 2,
+          "tool": "price",
+          "input": "monitor",
+          "output": "12000"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "input": "55000-12000",
+          "output": "43000"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "category": "comparative_reasoning",
+      "difficulty": "hard",
+      "question": "How much more does a keyboard cost than a mouse? Number only.",
+      "expected": "800",
+      "answer": "800",
+      "expected_tools": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "tools_used": [
+        "price",
+        "price",
+        "calculator"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.07,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "keyboard",
+          "output": "1500"
+        },
+        {
+          "step": 2,
+          "tool": "price",
+          "input": "mouse",
+          "output": "700"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "input": "1500-700",
+          "output": "800"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "category": "compositional_checkout",
+      "difficulty": "hard",
+      "question": "Calculate the total cost for 2 units of laptop with promo code CORP20. Number only.",
+      "expected": "88000",
+      "answer": "88000",
+      "expected_tools": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "tools_used": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.08,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "laptop",
+          "output": "55000"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "55000*2",
+          "output": "110000"
+        },
+        {
+          "step": 3,
+          "tool": "apply_discount",
+          "input": "110000,CORP20",
+          "output": "88000"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "category": "compositional_checkout",
+      "difficulty": "hard",
+      "question": "Calculate the total cost for 4 units of headset with promo code FLAT500. Number only.",
+      "expected": "17500",
+      "answer": "17500",
+      "expected_tools": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "tools_used": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.07,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "headset",
+          "output": "4500"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "4500*4",
+          "output": "18000"
+        },
+        {
+          "step": 3,
+          "tool": "apply_discount",
+          "input": "18000,FLAT500",
+          "output": "17500"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "category": "compositional_checkout",
+      "difficulty": "hard",
+      "question": "Calculate the total cost for 3 units of monitor with promo code SAVE10. Number only.",
+      "expected": "32400",
+      "answer": "32400",
+      "expected_tools": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "tools_used": [
+        "apply_discount",
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": false,
+      "trajectory_efficiency": 0.75,
+      "recovered_from_error": true,
+      "steps_taken": 5,
+      "latency_ms": 0.1,
+      "total_tokens": 1410,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "apply_discount",
+          "input": "110000",
+          "error": "error: ValueError: Expected format '<amount>,<code_name>'"
+        },
+        {
+          "step": 2,
+          "tool": "price",
+          "input": "monitor",
+          "output": "12000"
+        },
+        {
+          "step": 3,
+          "tool": "calculator",
+          "input": "12000*3",
+          "output": "36000"
+        },
+        {
+          "step": 4,
+          "tool": "apply_discount",
+          "input": "36000,SAVE10",
+          "output": "32400"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "category": "compositional_checkout",
+      "difficulty": "hard",
+      "question": "Calculate the total cost for 10 units of keyboard with promo code FLAT500. Number only.",
+      "expected": "14500",
+      "answer": "14500",
+      "expected_tools": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "tools_used": [
+        "price",
+        "calculator",
+        "apply_discount"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 4,
+      "latency_ms": 0.08,
+      "total_tokens": 1028,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "price",
+          "input": "keyboard",
+          "output": "1500"
+        },
+        {
+          "step": 2,
+          "tool": "calculator",
+          "input": "1500*10",
+          "output": "15000"
+        },
+        {
+          "step": 3,
+          "tool": "apply_discount",
+          "input": "15000,FLAT500",
+          "output": "14500"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "category": "edge_case",
+      "difficulty": "adversarial",
+      "question": "Is the webcam currently in stock? Answer with 'yes' or 'no' only.",
+      "expected": "no",
+      "answer": "no",
+      "expected_tools": [
+        "check_stock"
+      ],
+      "tools_used": [
+        "check_stock"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "check_stock",
+          "input": "webcam",
+          "output": "0"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "category": "edge_case",
+      "difficulty": "adversarial",
+      "question": "Can we fulfill an order for 20 laptops right now? Answer 'yes' or 'no' only.",
+      "expected": "no",
+      "answer": "no",
+      "expected_tools": [
+        "check_stock"
+      ],
+      "tools_used": [
+        "check_stock"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.03,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "check_stock",
+          "input": "laptop",
+          "output": "14"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "category": "edge_case",
+      "difficulty": "adversarial",
+      "question": "What is the total value of all units of headset currently in stock? Number only.",
+      "expected": "81000",
+      "answer": "80000",
+      "expected_tools": [
+        "price",
+        "check_stock",
+        "calculator"
+      ],
+      "tools_used": [],
+      "outcome": "no_tool_used",
+      "tool_selection_match": false,
+      "sequence_exact_match": false,
+      "trajectory_efficiency": 0.0,
+      "recovered_from_error": false,
+      "steps_taken": 1,
+      "latency_ms": 0.01,
+      "total_tokens": 182,
+      "trace": []
+    },
+    {
+      "id": 36,
+      "category": "edge_case",
+      "difficulty": "adversarial",
+      "question": "Order A105 is currently in what status? Answer with one word.",
+      "expected": "processing",
+      "answer": "processing",
+      "expected_tools": [
+        "order_details"
+      ],
+      "tools_used": [
+        "order_details"
+      ],
+      "outcome": "success",
+      "tool_selection_match": true,
+      "sequence_exact_match": true,
+      "trajectory_efficiency": 1.0,
+      "recovered_from_error": false,
+      "steps_taken": 2,
+      "latency_ms": 0.05,
+      "total_tokens": 414,
+      "trace": [
+        {
+          "step": 1,
+          "tool": "order_details",
+          "input": "A105",
+          "output": "status=processing, total=25500, customer=C04, items=monitor,monitor,keyboard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+[
+  {
+    "id": 1,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the status of order A101? Answer with one word.",
+    "expected": "shipped",
+    "tools": [
+      "order_status"
+    ],
+    "mock_inputs": [
+      "A101"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the status of order A102? Answer with one word.",
+    "expected": "pending",
+    "tools": [
+      "order_status"
+    ],
+    "mock_inputs": [
+      "A102"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the status of order A103? Answer with one word.",
+    "expected": "cancelled",
+    "tools": [
+      "order_status"
+    ],
+    "mock_inputs": [
+      "A103"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the status of order A104? Answer with one word.",
+    "expected": "delivered",
+    "tools": [
+      "order_status"
+    ],
+    "mock_inputs": [
+      "A104"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the price of a laptop? Answer with the number only.",
+    "expected": "55000",
+    "tools": [
+      "price"
+    ],
+    "mock_inputs": [
+      "laptop"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the price of a mouse? Answer with the number only.",
+    "expected": "700",
+    "tools": [
+      "price"
+    ],
+    "mock_inputs": [
+      "mouse"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the price of a monitor? Answer with the number only.",
+    "expected": "12000",
+    "tools": [
+      "price"
+    ],
+    "mock_inputs": [
+      "monitor"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "What is the price of a keyboard? Answer with the number only.",
+    "expected": "1500",
+    "tools": [
+      "price"
+    ],
+    "mock_inputs": [
+      "keyboard"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "How many units of webcam are currently in stock? Number only.",
+    "expected": "0",
+    "tools": [
+      "check_stock"
+    ],
+    "mock_inputs": [
+      "webcam"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "single_lookup",
+    "difficulty": "easy",
+    "question": "How many units of headset are currently in stock? Number only.",
+    "expected": "18",
+    "tools": [
+      "check_stock"
+    ],
+    "mock_inputs": [
+      "headset"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "arithmetic",
+    "difficulty": "easy",
+    "question": "Use the calculator: 37 * 48. Number only.",
+    "expected": "1776",
+    "tools": [
+      "calculator"
+    ],
+    "mock_inputs": [
+      "37*48"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "arithmetic",
+    "difficulty": "easy",
+    "question": "Use the calculator: 125 * 64. Number only.",
+    "expected": "8000",
+    "tools": [
+      "calculator"
+    ],
+    "mock_inputs": [
+      "125*64"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "arithmetic",
+    "difficulty": "easy",
+    "question": "Use the calculator: 999 * 12. Number only.",
+    "expected": "11988",
+    "tools": [
+      "calculator"
+    ],
+    "mock_inputs": [
+      "999*12"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "arithmetic",
+    "difficulty": "easy",
+    "question": "Use the calculator: 2048 * 16. Number only.",
+    "expected": "32768",
+    "tools": [
+      "calculator"
+    ],
+    "mock_inputs": [
+      "2048*16"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "arithmetic",
+    "difficulty": "easy",
+    "question": "Use the calculator: 450 * 18. Number only.",
+    "expected": "8100",
+    "tools": [
+      "calculator"
+    ],
+    "mock_inputs": [
+      "450*18"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "arithmetic",
+    "difficulty": "easy",
+    "question": "Use the calculator: 12500 * 4. Number only.",
+    "expected": "50000",
+    "tools": [
+      "calculator"
+    ],
+    "mock_inputs": [
+      "12500*4"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "multi_hop_math",
+    "difficulty": "medium",
+    "question": "What do 3 units of laptop cost? Number only.",
+    "expected": "165000",
+    "tools": [
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "laptop",
+      "55000*3"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "multi_hop_math",
+    "difficulty": "medium",
+    "question": "What do 12 units of mouse cost? Number only.",
+    "expected": "8400",
+    "tools": [
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "mouse",
+      "700*12"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "multi_hop_math",
+    "difficulty": "medium",
+    "question": "What do 4 units of monitor cost? Number only.",
+    "expected": "48000",
+    "tools": [
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "monitor",
+      "12000*4"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "multi_hop_math",
+    "difficulty": "medium",
+    "question": "What do 7 units of keyboard cost? Number only.",
+    "expected": "10500",
+    "tools": [
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "keyboard",
+      "1500*7"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "multi_hop_math",
+    "difficulty": "medium",
+    "question": "What do 5 units of headset cost? Number only.",
+    "expected": "22500",
+    "tools": [
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "headset",
+      "4500*5"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "multi_hop_math",
+    "difficulty": "medium",
+    "question": "What do 2 units of webcam cost? Number only.",
+    "expected": "6400",
+    "tools": [
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "webcam",
+      "3200*2"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "multi_hop_promo",
+    "difficulty": "medium",
+    "question": "What is the final price of one laptop after applying promo code SAVE10? Number only.",
+    "expected": "49500",
+    "tools": [
+      "price",
+      "apply_discount"
+    ],
+    "mock_inputs": [
+      "laptop",
+      "55000,SAVE10"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "multi_hop_promo",
+    "difficulty": "medium",
+    "question": "What is the final price of one monitor after applying promo code CORP20? Number only.",
+    "expected": "9600",
+    "tools": [
+      "price",
+      "apply_discount"
+    ],
+    "mock_inputs": [
+      "monitor",
+      "12000,CORP20"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "comparative_reasoning",
+    "difficulty": "hard",
+    "question": "How much more does a laptop cost than a mouse? Number only.",
+    "expected": "54300",
+    "tools": [
+      "price",
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "laptop",
+      "mouse",
+      "55000-700"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "comparative_reasoning",
+    "difficulty": "hard",
+    "question": "How much more does a monitor cost than a keyboard? Number only.",
+    "expected": "10500",
+    "tools": [
+      "price",
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "monitor",
+      "keyboard",
+      "12000-1500"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "comparative_reasoning",
+    "difficulty": "hard",
+    "question": "How much more does a laptop cost than a monitor? Number only.",
+    "expected": "43000",
+    "tools": [
+      "price",
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "laptop",
+      "monitor",
+      "55000-12000"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "comparative_reasoning",
+    "difficulty": "hard",
+    "question": "How much more does a keyboard cost than a mouse? Number only.",
+    "expected": "800",
+    "tools": [
+      "price",
+      "price",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "keyboard",
+      "mouse",
+      "1500-700"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "compositional_checkout",
+    "difficulty": "hard",
+    "question": "Calculate the total cost for 2 units of laptop with promo code CORP20. Number only.",
+    "expected": "88000",
+    "tools": [
+      "price",
+      "calculator",
+      "apply_discount"
+    ],
+    "mock_inputs": [
+      "laptop",
+      "55000*2",
+      "110000,CORP20"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "compositional_checkout",
+    "difficulty": "hard",
+    "question": "Calculate the total cost for 4 units of headset with promo code FLAT500. Number only.",
+    "expected": "17500",
+    "tools": [
+      "price",
+      "calculator",
+      "apply_discount"
+    ],
+    "mock_inputs": [
+      "headset",
+      "4500*4",
+      "18000,FLAT500"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "compositional_checkout",
+    "difficulty": "hard",
+    "question": "Calculate the total cost for 3 units of monitor with promo code SAVE10. Number only.",
+    "expected": "32400",
+    "tools": [
+      "price",
+      "calculator",
+      "apply_discount"
+    ],
+    "mock_inputs": [
+      "monitor",
+      "12000*3",
+      "36000,SAVE10"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "compositional_checkout",
+    "difficulty": "hard",
+    "question": "Calculate the total cost for 10 units of keyboard with promo code FLAT500. Number only.",
+    "expected": "14500",
+    "tools": [
+      "price",
+      "calculator",
+      "apply_discount"
+    ],
+    "mock_inputs": [
+      "keyboard",
+      "1500*10",
+      "15000,FLAT500"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "edge_case",
+    "difficulty": "adversarial",
+    "question": "Is the webcam currently in stock? Answer with 'yes' or 'no' only.",
+    "expected": "no",
+    "tools": [
+      "check_stock"
+    ],
+    "mock_inputs": [
+      "webcam"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "edge_case",
+    "difficulty": "adversarial",
+    "question": "Can we fulfill an order for 20 laptops right now? Answer 'yes' or 'no' only.",
+    "expected": "no",
+    "tools": [
+      "check_stock"
+    ],
+    "mock_inputs": [
+      "laptop"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "edge_case",
+    "difficulty": "adversarial",
+    "question": "What is the total value of all units of headset currently in stock? Number only.",
+    "expected": "81000",
+    "tools": [
+      "price",
+      "check_stock",
+      "calculator"
+    ],
+    "mock_inputs": [
+      "headset",
+      "headset",
+      "4500*18"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "edge_case",
+    "difficulty": "adversarial",
+    "question": "Order A105 is currently in what status? Answer with one word.",
+    "expected": "processing",
+    "tools": [
+      "order_details"
+    ],
+    "mock_inputs": [
+      "A105"
+    ]
+  }
+]
